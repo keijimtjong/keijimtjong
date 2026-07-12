@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name/Alias] 👋
+# Hi there, I'm Keiji M Tjong, call me Keiji 👋
 
 ### Student @ Binus University | Software Engineer | AI & Math Enthusiast
 
