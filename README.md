@@ -1,45 +1,43 @@
-<h2 align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
+# Hi there, I'm [Your Name/Alias] 👋
 
-###
+### Student @ Binus University | Software Engineer | AI & Math Enthusiast
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/keijimtjong/keijimtjong/stats-output/stats.svg" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/keijimtjong/keijimtjong/languages-output/languages.svg" height="150" alt="languages graph"  />
-</div>
+I am a **Computer Science & Mathematics** student at Bina Nusantara University. I bridge the gap between abstract mathematical concepts and practical software solutions. Driven by a deep love for technology, I spend my time exploring artificial intelligence, optimization, and building responsive web applications.
 
-###
+---
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+## 🚀 About Me
 
-###
+- 🎓 **Current Focus:** Pursuing my degree in CS & Math at Binus, deep-diving into algorithms and data models.
+- 💻 **Roles:** Junior Programmer | Software Engineer | Prompt Engineer.
+- 🧠 **Interests:** Artificial Intelligence, Machine Learning, Mathematical Modeling, and Web Development.
+- ⚡ **Fun Fact:** I treat prompt engineering like a programming language of its own to get the best out of generative AI.
 
-<div align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+---
 
-###
+## 🛠️ Tech Stack & Tooling
 
-<br clear="both">
+### 🗣️ Languages
+`Python` `JavaScript` `HTML5` `CSS3` `PHP`
 
-<img src="https://raw.githubusercontent.com/keijimtjong/keijimtjong/snake-output/snake.svg" alt="Snake animation" />
+### 🏗️ Frameworks & Libraries
+`React` `Vue.js` `Vite`
 
-###
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=keijimtjong&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180px"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keijimtjong&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
+</p>
+
+---
+
+## 🤝 Let's Connect!
+
+- **LinkedIn:** [https://www.linkedin.com/in/keijimtjong/](https://www.linkedin.com/in/keijimtjong/)
+- **Email:** [keijimasahirotjong@gmail.com](mailto:keijimasahirotjong@gmail.com)
+- **Portfolio:** [keijimt.my.id](https://keijimt.my.id)
+
+"The best way to predict the future is to invent it." 🚀
