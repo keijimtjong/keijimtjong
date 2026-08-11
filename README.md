@@ -25,15 +25,6 @@ I am a **Computer Science & Mathematics** student at Bina Nusantara University. 
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=keijimtjong&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="180px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=keijimtjong&layout=compact&theme=tokyonight" alt="Top Languages" height="180px"/>
-</p>
-
----
-
 ## 🤝 Let's Connect!
 
 - **LinkedIn:** [https://www.linkedin.com/in/keijimtjong/](https://www.linkedin.com/in/keijimtjong/)
